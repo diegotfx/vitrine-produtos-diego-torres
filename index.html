@@ -1,0 +1,14 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Produtos Diego Torres</title><style>body{margin:0;font-family:system-ui;background:#081426;color:#fff}header{padding:48px 20px;text-align:center}h1{font-size:42px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;padding:20px;max-width:1200px;margin:auto}.card{background:#102544;border:1px solid #244a7a;border-radius:18px;padding:22px}.price{font-size:32px;color:#ffd200;font-weight:800}a{display:inline-block;margin:6px 6px 0 0;padding:10px 14px;border-radius:10px;background:#ffd200;color:#081426;text-decoration:none;font-weight:700}.tag{color:#8fc1ff}</style></head><body><header><h1>Produtos Diego Torres</h1><p>Vender Fora, low ticket, mentoria e guias</p></header><main class="grid" id="g"></main><script>
+const p=[
+["Mentoria Individual","High ticket","R$ 3.500","https://pay.kiwify.com.br/3gkodS7","https://pay.hotmart.com/T109293755T"],
+["Mentoria Turma de Janeiro","Grupo","R$ 900","https://pay.kiwify.com.br/kIyRk1o","https://pay.hotmart.com/U109293834W"],
+["Combo Vender Fora","Low ticket","R$ 49,90","https://pay.kiwify.com.br/kQvJJ5s","https://pay.hotmart.com/U109331766H"],
+["Afiliado em Dólar","Ebook","R$ 39,90","https://pay.kiwify.com.br/eVLQUU4","https://pay.hotmart.com/D109294230F"],
+["Planner Vender Fora","Low ticket","R$ 19,90","https://pay.kiwify.com.br/dPb0f2J","https://pay.hotmart.com/W109331646R"],
+["Kit Scripts em Inglês","Low ticket","R$ 9,90","https://pay.kiwify.com.br/27ldf9K","https://pay.hotmart.com/B109331703K"],
+["Combo Criador IA","IA","R$ 19,90","https://pay.kiwify.com.br/acRESpO","https://pay.hotmart.com/P109293970M"],
+["Guia Criador de Vídeos com IA","IA","R$ 39,90","https://pay.kiwify.com.br/jyASl1R","https://pay.hotmart.com/Q109294111D"],
+["Guia IA no Dia a Dia","IA","R$ 19,90","https://pay.kiwify.com.br/hgUGoC0","https://pay.hotmart.com/L109294175E"],
+["Kit 30 Roteiros","IA","R$ 9,90","https://pay.kiwify.com.br/Jpsr781","https://pay.hotmart.com/I109294050V"]];
+document.getElementById('g').innerHTML=p.map(x=>`<section class="card"><div class="tag">${x[1]}</div><h2>${x[0]}</h2><div class="price">${x[2]}</div><a href="${x[3]}">Kiwify</a><a href="${x[4]}">Hotmart</a></section>`).join('');
+</script></body></html>
