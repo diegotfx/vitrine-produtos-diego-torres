@@ -1,2 +1,3 @@
 # Vitrine Diego Torres, padrão Apple
 Dinâmica: hero tela cheia por produto principal, título curto, subtítulo de benefício, Saiba mais e Comprar, imagem grande central. Depois grade 2 colunas de promos alternando fundo claro e escuro. Tipografia system, muito espaço em branco, preço discreto, um CTA principal por bloco. Cadência: 1 hero mentoria, 1 hero combo, grade low ticket, grade IA, rodapé. Todo produto novo entra como promo na grade seguindo título, benefício em 1 linha, preço, Kiwify e Hotmart.
+Referencias GitHub estudadas: abressiddique/apple-website e clones React+GSAP+Three.js. Padrao: scroll reveal, gradiente vivo, produto flutuando, parallax, carrossel horizontal.
